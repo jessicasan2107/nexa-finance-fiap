@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nexa Finance | FIAP</title>
+    <link rel="stylesheet" href="tailwind-gerado.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans">
+    <aside class="menu-lateral">
+        <strong>Nexa Finance</strong>
+
+        <ul>
+            <li>Início</li>
+            <li>Nova Transação</li>
+            <li class="menu-ativo">Movimentações</li>
+            <li>Metas Financeiras</li>
+        </ul>
+    </aside>
+    <main class="conteudo">
+        <h1>Movimentações</h1>
+        <p>Consulte e acompanhe suas movimentações financeiras.</p>
+        <div class="flex flex-col gap-4 sm:flex-row sm:flex-wrap">
+            <section class="cartao">
+                <h2>Entradas no período</h2>
+                <p class="valor-entrada">R$ 5.000,00</p>
+            </section>
+            <section class="cartao">
+                <h2>Saídas no período</h2>
+                <p class="valor-saida">R$ 455,30</p>
+            </section>
+            <section class="cartao">
+                <h2>Saldo do período</h2>
+                <p class="valor-saldo">R$ 4.544,70</p>
+            </section>
+        </div>
+        <div class="filtros">
+            <input type="search" class="campo-filtro" placeholder="Buscar movimentação"
+                aria-label="Buscar movimentação">
+            <select class="campo-filtro" aria-label="Categoria">
+                <option value="">Categoria</option>
+                <option value="renda">Renda</option>
+                <option value="alimentacao">Alimentação</option>
+                <option value="assinaturas">Assinaturas</option>
+                <option value="saude">Saúde</option>
+            </select>
+
+            <select class="campo-filtro" aria-label="Período">
+                <option value="">Período</option>
+                <option value="2026-09">Setembro de 2026</option>
+            </select>
+        </div>
+        <div class="area-tabela">
+            <table class="tabela-movimentacoes">
+                <thead>
+                    <tr>
+                        <th scope="col">Data</th>
+                        <th scope="col">Descrição</th>
+                        <th scope="col">Categoria</th>
+                        <th scope="col">Valor</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>15/09/2026</td>
+                        <td>Salário</td>
+                        <td>Renda</td>
+                        <td class="valor-entrada">R$ +5.000,00</td>
+                    </tr>
+                    <tr>
+                        <td>18/09/2026</td>
+                        <td>Supermercado</td>
+                        <td>Alimentação</td>
+                        <td class="valor-saida">R$ -320,00</td>
+                    </tr>
+                    <tr>
+                        <td>22/09/2026</td>
+                        <td>Streaming</td>
+                        <td>Assinaturas</td>
+                        <td class="valor-saida">R$ -49,90</td>
+                    </tr>
+                    <tr>
+                        <td>25/09/2026</td>
+                        <td>Farmácia</td>
+                        <td>Saúde</td>
+                        <td class="valor-saida">R$ -85,40</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+
+</html>
